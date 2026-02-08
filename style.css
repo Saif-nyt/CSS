@@ -1,4 +1,30 @@
-p{
-    background-color: aquamarine;
-    display: inline-block;
+*{color:white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+
+a{ margin-right: 200px;}
+
+
+
+.container { background-color: #0f1111;
+
+
+    height: 60px;}
+    
+    
+    
+    #a{ color: #f08804;
+        font-size: 25px;
+        text-decoration: none ;
+    }
+#b{ text-decoration: none ;
+}
+button{ background-color: #f08804;
+
+
+
+
+    a{ margin-right: 200px;}
